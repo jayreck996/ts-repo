@@ -1,3 +1,5 @@
+2026-11-29 23:40 UTC | -ts-toifood-web | WRITE_FAIL     | --- | skill error: Command failed: claude --dangerously-skip-permissions --print /ts-repo/must-update-md -ts-toifood-web
+Warning: no stdin 
 2026-11-22 23:12 UTC | -ts-toifood-back | WRITE_OK       | --- | 2/2 entries committed
 2026-11-22 23:12 UTC | -ts-toifood-web | WRITE_OK       | --- | 0/0 entries committed
 2026-11-15 22:28 UTC | -ts-toifood-back | WRITE_OK       | --- | 2/2 entries committed
